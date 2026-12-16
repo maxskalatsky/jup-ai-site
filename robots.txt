@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jup-ai.com/sitemap.xml
